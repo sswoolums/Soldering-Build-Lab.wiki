@@ -15,3 +15,5 @@ For the procedure to assemble the robot I snapped together the body components e
 
 I then ran all of the wires to the robot following the wiring diagram. This required running a couple of dozen wires from the various components, and conecting the arduino and miniboard via wires to the breadboard. Once I completed the wiring I had it checked off by the TA to verify it was correct.
 
+![](https://github.com/sswoolums/Soldering-Build-Lab/blob/master/20190213_152024.jpg)
+
